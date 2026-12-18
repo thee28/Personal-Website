@@ -44,7 +44,7 @@ export function HomePage() {
         </h1>
         <p className="home-reveal-item max-w-2xl text-xl leading-relaxed text-[var(--muted)] md:text-2xl">
           I am a sophomore at Tufts University majoring in Computer Science with a minor in
-          Music, Sound, and Culture.
+          Entrepreneurship.
         </p>
         <div className="home-reveal-item pt-4">
           <LiquidButton

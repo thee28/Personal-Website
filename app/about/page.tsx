@@ -18,7 +18,7 @@ export default function About() {
             <p className="leading-relaxed text-[var(--muted)]">
               I&apos;m a software engineer based in Medford, MA. I was born in Thailand and moved to
               the US when I was 11. Right now I&apos;m a sophomore at Tufts University studying
-              Computer Science with a minor in Music, Sound, and Culture.
+              Computer Science with a minor in Entrepreneurship.
             </p>
           </section>
 
